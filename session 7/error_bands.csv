@@ -1,0 +1,4 @@
+error_band,count,percentage,rmse_pct_of_mean_units
+under 10 units,31,34.44,8.69
+10 to 25 units,34,37.78,8.69
+over 25 units,25,27.78,8.69
