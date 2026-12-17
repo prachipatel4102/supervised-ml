@@ -1,0 +1,5 @@
+model,test_rmse_passengers
+AR(2) on log_diff,91.68204862097184
+MA(2) on log_diff,78.70536226425965
+"ARMA(1,1) on log_diff",89.2220402912377
+"ARIMA(1,1,1) on log",126.15653463080058
